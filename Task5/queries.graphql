@@ -1,0 +1,6 @@
+type Query {
+  client(id: ID!): Client
+  clients(limit: Int = 10, offset: Int = 0): [Client!]!
+  clientDocuments(clientId: ID!): [Document!]!
+  clientRelatives(clientId: ID!): [Relative!]!
+}
